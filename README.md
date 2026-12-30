@@ -65,6 +65,16 @@ yarn build
 
 The static site will be generated in `dist/`.
 
+Run `node scripts/validate-contact.js` after building to check the email
+links in the generated HTML. For a browser check, use `npm run preview`
+because the dev server renders the app in the browser.
+
+- Disable JavaScript and reload the homepage. The contact links should
+  follow the introduction without an empty skill cloud.
+- Follow **Get In Touch**. Check that the email link works without the
+  booking widget.
+- Re-enable JavaScript and reload to check the interactive controls.
+
 ### Lint
 
 ```bash

@@ -16,6 +16,11 @@ html.dark {
   --c-scrollbar-hover: #222;
 }
 
+/* The prerendered pages must also work without client-side handlers. */
+.no-js .requires-js {
+  display: none;
+}
+
 ::selection {
   background: #8884;
 }

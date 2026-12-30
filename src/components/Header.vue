@@ -21,6 +21,7 @@ const { y: scroll } = useWindowScroll()
       <Logo />
     </RouterLink>
     <button
+      class="requires-js"
       title="Scroll to top"
       fixed right-3 bottom-3 w-10 h-10 hover:op100 rounded-full
       hover-bg-hex-8883 transition duration-300 z-100 print:hidden
@@ -50,7 +51,7 @@ const { y: scroll } = useWindowScroll()
         <a href="https://linkedin.com/in/venkivijay" target="_blank" title="LinkedIn" class="lt-md:hidden">
           <div i-uil-linkedin />
         </a>
-        <ToggleTheme />
+        <ToggleTheme class="requires-js" />
       </div>
     </nav>
   </header>

@@ -116,11 +116,11 @@ In case you are interested, here are the [hardware/software I use](/use).
 
 ---
 
-Give the sphere a spin and check out my skills!
+<p class="requires-js">Give the sphere a spin and check out my skills!</p>
 
 <SkillCloud :skills="frontmatter.skills" />
 
----
+<hr class="requires-js">
 
 Find me on
 
@@ -130,4 +130,4 @@ Find me on
   <a href="https://www.instagram.com/venki.vj" target="_blank"><span op75 i-simple-icons-instagram /> Instagram</a>
 </p>
 
-Or mail me at <span font-mono>venkivijay@hotmail.com</span>
+Or mail me at <EmailLink />

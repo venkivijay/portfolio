@@ -131,7 +131,7 @@ watch(isDark, () => {
 <template>
   <div>
     <div
-      ref="container" class="relative overflow-hidden aspect-square w-4/5 max-w-144 mx-auto"
+      ref="container" class="requires-js relative overflow-hidden aspect-square w-4/5 max-w-144 mx-auto"
       aria-hidden="true"
       @pointerdown="handleInteraction"
       @pointerup="handleInteraction"
